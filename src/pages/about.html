@@ -1,0 +1,76 @@
+    <!-- Page Content -->
+    <div class="container">
+
+        <!-- Page Heading/Breadcrumbs -->
+        <div class="row">
+            <div class="col-lg-12">
+                <h1 class="page-header">Resources
+                </h1>
+                <ol class="breadcrumb">
+                    <li><a href="#">Home</a>
+                    </li>
+		    <li class="active">Resources</li>
+                </ol>
+            </div>
+        </div>
+        <!-- /.row -->
+
+
+	<div style="height:530px;overflow-y:scroll;">
+            <div id="org-resources" class="dol-lg-12" >
+
+                    <h3>Resources in the BAND</h3>
+		    <p><b>The current available applications in BAND are:</b></p>
+		    <ul style="display: grid; grid-template-columns: repeat(2, 1fr);" >
+			    <li>CellProfiler (v3.18 and v4.25)</li>
+			    <li>Fiji</li>
+                            <li>ilastik (GPU)</li>
+                            <li>PlantSeg</li>
+                            <li>Napari </li>
+                            <li>Cellpose</li>
+                            <li>QuPath</li>
+			    <li>JupyterLab (with various GPU kernels)</li>
+			    <li>RStudio</li>
+			    <li>MATLAB(bring your own license)</li>
+			    <li>DeepLabCut</li>
+			    <li>KNIME</li>
+			    <li>owncloud</li>
+			    <li>ChimeraX (GPU)</li>
+			    <li>TissUUmaps</li>
+			    <li>OMERO Insight</li>
+			    <li>aspera client</li>
+
+		    </ul>
+		    <p><b>The total resources available for user desktops are:</b></p>
+                    <ul>
+                        <li>
+                            8 GPUs for computation and graphics rendering
+                        </li>
+                       
+                        <li>
+                            64 CPUs
+                        </li>
+                        <li>
+                            680GB RAM
+                        </li>
+                    </ul>
+
+                    <p>The current limits for a desktop per user is currently &lt;=4 CPU, &lt;=1GPU, &lt;=80G RAM. We could change this limits based on number of course participants.</p>
+<!--
+                    <p>In addition to the above resources, the following resources can also be used for internal cluster jobs submitted from within BAND desktops (via the SLURM scheduler):</p>
+                    <ul>
+                        <li>192 CPUs</li>
+                        <li>960GB RAM</li>
+                    </ul>
+-->
+                    <h5>Important notes:</h5>
+                    <ul>
+                        <li>Local disk space is limited. Put large data sets in S3 buckets.</li>
+                        <li>Adapt your data and software/workflow to make efficient use of cloud-based object storage, for example by using the ome.zarr format for image data.</li>
+                        <li>Disk-based I/O performance is not on par with that of file systems found in most high-performance computing centres. For files in the range 10 MB to 1 GB, reading throughput is ~330 MB/s on the NFS-mounted home directory. Reading objects in the range 10 MB to 1 GB from EMBL S3 occurs at 110 MB/s. However, access is amenable to parallelization and reading smaller chunks in parallel can lead to big performance gains. </li>
+                    </ul>
+                 </div>
+
+  </div>
+    </div>
+        <!-- /.row -->

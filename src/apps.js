@@ -1,0 +1,25 @@
+// The applications shown on the start page (eosc-landingpage.html).
+export const apps = [
+  { name: 'CellProfiler', img: 'cp_logo.png', url: 'https://cellprofiler.org/', text: 'Cell image analysis software' },
+  { name: 'Fiji', img: 'fiji.png', url: 'https://fiji.sc', text: 'Image processing package — a "batteries-included" distribution of ImageJ, bundling many plugins which facilitate scientific image analysis.' },
+  { name: 'ilastik', img: 'ilastik.png', url: 'https://ilastik.org', text: 'The interactive learning and segmentation toolkit' },
+  { name: 'PlantSeg', img: 'plantseg.png', url: 'https://github.com/hci-unihd/plant-seg', text: 'Cell instance aware segmentation in densely packed 3D volumetric images: a two stages strategy (neural network + segmentation).' },
+  { name: 'Napari', img: 'napari.jpg', url: 'https://napari.org', text: 'Fast, interactive, multi-dimensional image viewer for Python.' },
+  { name: 'Cellpose', img: 'cellpose.png', url: 'https://github.com/MouseLand/cellpose', text: 'A generalist algorithm for cell and nucleus segmentation that can be optimized for your own data.' },
+  { name: 'QuPath', img: 'qupath.png', url: 'https://qupath.github.io/', text: 'Bioimage analysis software, especially for whole slide image analysis and digital pathology.' },
+  { name: 'JupyterLab', img: 'jupyterlab.png', url: 'https://jupyter.org/', text: 'A next-generation web-based user interface for Project Jupyter' },
+  { name: 'RStudio', img: 'rstudio.png', url: 'https://rstudio.com', text: 'Integrated development environment for R, a programming language for statistical computing and graphics.' },
+  { name: 'Matlab', img: 'matlab.png', url: 'http://www.mathworks.com', text: 'A programming and numerical computing platform to analyze data, develop algorithms, and build models.' },
+  { name: 'StarFish', img: 'starfish.png', url: 'https://spacetx-starfish.readthedocs.io/en/latest/index.html', text: 'A Python library for processing images of image-based spatial transcriptomics.' },
+  { name: 'XNAT Desktop Client', img: 'xnd.png', url: 'https://wiki.xnat.org/xnat-tools/xnat-desktop-client-dxm', text: 'Full-featured upload and download application that integrates with XNAT 1.7.5 and later.' },
+  { name: 'KNIME', img: 'knime.jpg', url: 'https://knime.com', text: 'Free and open-source data analytics, reporting and integration platform.' },
+  { name: 'Panoply', img: 'panoply.png', url: 'https://www.giss.nasa.gov/tools/panoply/', text: 'Plots geo-gridded arrays from netCDF, HDF and GRIB datasets.' },
+  { name: 'ownCloud', img: 'owncloud.png', url: 'https://owncloud.com', text: 'File sync and share platform.' },
+  { name: 's3fs', img: 's3fs.png', url: 'https://github.com/s3fs-fuse/s3fs-fuse/', text: 'Mount S3 buckets as a file system' },
+  { name: 'DeepLabCut', img: 'dlc.png', url: 'http://www.mackenziemathislab.org/deeplabcut', text: 'A software package for animal pose estimation' },
+  { name: 'ChimeraX', img: 'chimerax.svg', url: 'https://www.cgl.ucsf.edu/chimerax/', text: 'The next-generation molecular visualization program' },
+  { name: 'TissUUmaps', img: 'tissuumaps.png', url: 'https://tissuumaps.github.io/', text: 'Browser-based tool for fast visualization and exploration of millions of data points overlaying a tissue sample.' },
+  { name: 'Rclone', img: 'rclone.svg', url: 'https://rclone.org', text: 'Manage files on cloud storage; a feature-rich alternative to cloud vendors\' web storage interfaces.' },
+  { name: 'Aspera Desktop Client', img: 'aspera.png', url: 'https://ibm.com/products/aspera', text: 'Fast data transfer.' },
+  { name: 'OMERO.insight', img: 'omero-logomark.svg', url: 'https://github.com/ome/omero-insight', text: 'A client to visualize and manipulate image data and metadata on an OMERO server.' }
+]

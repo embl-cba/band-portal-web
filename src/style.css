@@ -1,0 +1,132 @@
+/* BAND portal: the colours of the old portal (templatemo "awesome" theme as
+   used by eosc-js), on Bootstrap 5. No web fonts: system fonts only. */
+:root {
+  --band-navy: #16405B;
+  --band-navy-dark: #0f2f44;
+  --band-blue: #28a7e9;
+  --band-link: #47C6F8;
+  --band-gold: #F9B233;
+  --bs-primary: #1f7fb8;
+  --bs-primary-rgb: 31, 127, 184;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background: var(--band-navy);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+#app { display: flex; flex-direction: column; flex: 1; }
+main { flex: 1; }
+a { color: var(--band-link); }
+a:hover { color: #0ff; }
+
+.site-banner {
+  background: #c0392b;
+  color: #fff;
+  text-align: center;
+  padding: .7rem 1rem;
+}
+
+/* top strip: contact and partner logos */
+.site-top { background: var(--band-navy-dark); color: #9fb3c3; }
+.site-top .bi { color: var(--band-blue); }
+.site-top a { color: #c9d6e0; }
+.site-top .logos img { height: 34px; width: auto; }
+
+/* navigation: white bar as before */
+.site-nav { background: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
+.site-nav .navbar-brand { color: #16405B; font-weight: 500; font-size: 1.5rem; white-space: normal; }
+.site-nav .nav-link { color: #555; font-weight: 600; font-size: .9rem; }
+.site-nav .nav-link:hover,
+.site-nav .nav-link.router-link-exact-active { color: var(--band-blue); }
+.site-nav .nav-link.disabled { color: #bbb; }
+
+/* start page */
+.hero { padding: 3rem 0 2.5rem; font-size: 1.05rem; line-height: 1.6; }
+.hero h1 { font-weight: 400; }
+.hero mark { background: var(--band-gold); color: #16405B; padding: .05rem .35rem; border-radius: 3px; }
+.hero .agree .form-check-input { width: 1.15rem; height: 1.15rem; margin-top: .25rem; }
+.btn-hero, .btn-hero-outline {
+  border: 2px solid #fff;
+  border-radius: 3px;
+  color: #fff;
+  font-weight: 700;
+  min-width: 180px;
+  padding: .8rem 1.5rem;
+  background: transparent;
+  letter-spacing: .03em;
+}
+.btn-hero { background: var(--band-blue); border-color: var(--band-blue); }
+.btn-hero:hover:not(:disabled), .btn-hero-outline:hover { background: #fff; color: var(--band-navy); border-color: #fff; }
+.btn-hero:disabled { background: transparent; border-color: rgba(255, 255, 255, .4); color: rgba(255, 255, 255, .55); opacity: 1; }
+.hero .survey img { vertical-align: middle; }
+.hero .faces .bi { font-size: 1.3rem; margin: 0 .1rem; vertical-align: middle; }
+
+/* application tiles: logo on white, details on hover (as before) */
+.apps { padding: 2.5rem 0 4rem; border-top: 1px solid rgba(255, 255, 255, .1); }
+.app-tile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  background: #fff;
+  border-radius: 6px;
+  padding: 1.25rem;
+  overflow: hidden;
+  text-decoration: none;
+}
+.app-tile img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.app-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 1rem;
+  background: rgba(22, 64, 91, .92);
+  color: #fff;
+  opacity: 0;
+  transition: opacity .3s ease-in-out;
+  overflow: auto;
+  font-size: .85rem;
+}
+.app-overlay h3 { color: var(--band-blue); margin-bottom: .4rem; }
+.app-tile:hover .app-overlay, .app-tile:focus .app-overlay { opacity: 1; }
+
+/* inner pages */
+.page { padding-top: 2rem; padding-bottom: 3rem; }
+.page-title, .text-page .page-header { font-weight: 400; font-size: 2rem; margin-bottom: .75rem; }
+.breadcrumb, .text-page .breadcrumb { background: rgba(255, 255, 255, .06); padding: .5rem 1rem; border-radius: 4px; }
+.breadcrumb-item.active, .text-page .breadcrumb .active { color: #c9d6e0; }
+.breadcrumb-item + .breadcrumb-item::before { color: #9fb3c3; }
+.text-page .breadcrumb { list-style: none; display: flex; gap: .5rem; }
+.text-page .breadcrumb li + li::before { content: "/"; color: #9fb3c3; margin-right: .5rem; }
+.text-page table { color: inherit; }
+.text-page .table { --bs-table-bg: transparent; --bs-table-color: #fff; }
+.text-page .list-group-item { background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .12); }
+.text-page .list-group-item.active { background: var(--band-blue); border-color: var(--band-blue); }
+.text-page .list-group-item a { color: #fff; text-decoration: none; display: block; }
+.text-page img { max-width: 100%; height: auto; }
+
+/* desktop manager panels: white cards with a navy header */
+.panel { color: #222; border: 0; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
+.panel .card-header { background: #1f5577; color: #fff; font-weight: 600; user-select: none; }
+.panel .card-header .bi { margin-right: .35rem; }
+.panel a { color: inherit; }
+.panel .btn-primary, .panel .btn-primary:hover { color: #fff; }
+
+/* footer */
+.site-footer { background: var(--band-navy-dark); color: #9fb3c3; }
+.site-footer a { color: #c9d6e0; }
+
+/* toasts bottom right, as before */
+.toast-stack { position: fixed; right: 1rem; bottom: 1rem; z-index: 1100; display: flex; flex-direction: column; gap: .5rem; }
+.toast-stack .toast { background: #323232; color: #fff; border: 0; }
+.modal-content { color: #222; }
+
+/* desktop / ssh view: Guacamole fills the window */
+main.fullscreen { display: flex; }
+.connect { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 100vh; background: #000; }
+.guac-frame { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+.connect-msg { text-align: center; max-width: 36rem; padding: 2rem; z-index: 1; }
