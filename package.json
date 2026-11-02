@@ -1,6 +1,6 @@
 {
   "name": "band-portal-web",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Web front end of the BAND portal (Vue 3); replaces eosc-js (AngularJS 1.5)",
   "license": "MIT",

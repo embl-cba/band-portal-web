@@ -43,5 +43,5 @@ export const config = {
   },
 
   // shown on top of every page while set; '' for none (HTML allowed)
-  banner: ''
+  banner: '<strong>Upcoming courses:</strong> BAND will be under maintenance from <strong>October 27, 2026 to November 15, 2026</strong>. During this period, BAND will not be available.'
 }
