@@ -24,11 +24,13 @@ a { color: var(--band-link); }
 a:hover { color: #0ff; }
 
 .site-banner {
+  position: relative;
   background: #c0392b;
   color: #fff;
   text-align: center;
-  padding: .7rem 1rem;
+  padding: .7rem 3rem;
 }
+.site-banner .btn-close { position: absolute; top: 50%; right: 1rem; transform: translateY(-50%); }
 
 /* top strip: contact and partner logos */
 .site-top { background: var(--band-navy-dark); color: #9fb3c3; }
@@ -138,3 +140,6 @@ main.fullscreen { display: flex; }
 .ack-logo-dark { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .15); }
 .ack-logo-light { background: #fff; }
 .ack-logo:hover { outline: 2px solid var(--band-blue); }
+
+/* system status: a green smiley per line */
+.text-page .status-ok { color: lightgreen; font-size: 1.3rem; vertical-align: middle; margin-right: .5rem; }
