@@ -1,10 +1,10 @@
 # BAND portal web
 
 The web front end of the [BAND](https://github.com/embl-cba/band) portal
-(Bioimage ANalysis Desktop): start page, desktop manager, the desktop and SSH
-views (Guacamole), and the information pages. Vue 3, Vue Router and
-Bootstrap 5, built with Vite into static files. It replaces eosc-js
-(AngularJS 1.5).
+(Bioimage ANalysis Desktop):
+- start page, desktop manager, the desktop and SSH
+views (Guacamole), and the information pages.
+- Vue 3, Vue Router and Bootstrap 5, built with Vite into static files. 
 
 It is served by nginx on the portal VM and talks only to the portal's own
 backends, through the same reverse proxy:
@@ -16,8 +16,7 @@ backends, through the same reverse proxy:
 | `/guacamole/` | Guacamole with the BAND extension | the desktop or terminal, in an iframe |
 
 The connection to a desktop is handed to the Guacamole extension in a
-short-lived cookie (`vnc-credentials-strudel-web` / `ssh-credentials-strudel-web`,
-path `/`), as eosc-js did. URLs keep eosc-js's hash routes (`#/desktop-manager`,
+short-lived cookie. URLs keep eosc-js's hash routes (`#/desktop-manager`,
 `#/desktop-viewer/<job>`, ...), so old links work.
 
 ## Build
